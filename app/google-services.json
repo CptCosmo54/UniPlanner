@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272730435554",
+    "project_id": "uniplanner-90fe8",
+    "storage_bucket": "uniplanner-90fe8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272730435554:android:1bdcf555b3e58ade1cd3bb",
+        "android_client_info": {
+          "package_name": "com.example.uniplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzQQs8IginB8J0OJCodXPVW8n-cQHdeXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
